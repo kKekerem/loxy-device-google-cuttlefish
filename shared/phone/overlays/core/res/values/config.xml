@@ -68,4 +68,7 @@
 
   <!-- String indicating the package name of the vendor satellite service implementation -->
   <string name="config_satellite_service_package" translatable="false">com.google.android.telephony.satellite</string>
+
+  <!-- Loxy OS: Dark Mode Default (One UI Pure Dark Aesthetic) -->
+  <integer name="config_defaultNightMode">2</integer>
 </resources>

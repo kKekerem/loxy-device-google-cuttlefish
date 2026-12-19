@@ -81,3 +81,9 @@ endif # aosp_cf_x86_64_phone aosp_cf_x86_64_foldable
 ifeq ($(TARGET_PRODUCT),aosp_cf_x86_64_phone)
 PRODUCT_SOONG_ONLY := $(RELEASE_SOONG_ONLY_CUTTLEFISH)
 endif
+
+# Loxy OS Flagship System Applications
+PRODUCT_PACKAGES += \
+    LoxyCamera \
+    LoxyCalendar \
+    Settings
